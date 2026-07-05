@@ -1,0 +1,6 @@
+{
+  "name": "Oxford Creative Writing Coach",
+  "description": "An interactive, supportive creative writing feedback tool for Grade 6 students, adopting the persona of an Oxford creative writing expert. It guides students through actionable improvement loops without writing code or essays for them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
